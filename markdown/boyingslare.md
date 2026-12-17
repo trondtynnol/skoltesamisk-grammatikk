@@ -2,11 +2,45 @@
 
 Dette kapittelet gir en innføring i bøying av skoltesamiske ord med tilhørende øvingsoppgaver. Fokuset er på selve bøyinga av orda. For en beskrivelse av hvordan de ulike formene skal brukes, se kapitla om kasusbruk og setningslære.
 
-I første delkapittel beskrives oppbygninga av de skoltesamiske orda og hvordan de kan deles i uike grupper. Andre delkapittel gir en grundig innføring i stadieveksling og hvordan denne brukes i bøying av enstava substantiv, adjektiv og tallord. Tredje delkapittel beskriver vokalveksling, også dette med eksempel og oppgaver knytta til samme slags ord. Fjerde delkapittel beskriver verbbøyinga. Femte delkapittel beskriver bøyinga av alle nomen, dvs. substantiv, adjektiv, tallord og pronomen [INNDELING: allment gruppe for gruppe, spesielt for adjektiv, henvisning til syntakskapittel for fraser med tallord og/eller pronomen + substantiv]. I sjette kapittel behandles eiendomsendelsene.
+I første delkapittel beskrives oppbygninga av de skoltesamiske orda og hvordan de kan deles i ulike grupper. Andre delkapittel gir en grundig innføring i stadieveksling og hvordan denne brukes i bøying av enstava substantiv, adjektiv og tallord. Tredje delkapittel beskriver vokalveksling, også dette med eksempel og oppgaver knytta til samme slags ord. Fjerde delkapittel beskriver verbbøyinga. Femte delkapittel beskriver bøyinga av alle nomen, dvs. substantiv, adjektiv, tallord og pronomen [INNDELING: allment gruppe for gruppe, spesielt for adjektiv, henvisning til syntakskapittel for fraser med tallord og/eller pronomen + substantiv]. I sjette kapittel behandles eiendomsendelsene.
 
 ### Oppbygging og inndeling av skoltesamiske ord
 
+(Konsonant) Vokalsentrum Konsonantsentrum 
 
+### Om stadie- og vokalveksling
+
+Stadie- og vokalveksling er to sentrale prosesser i skoltesamisk ordbøying. Dette vil si at konsonanter og vokaler inne i sjølve ordstammen endrer seg når man bøyer ordet (i tillegg til at det kan bli lagt på endinger).
+
+> __Visste du...?__ Også norsk har vokalveksling i noen former av visse ord. For eksempel danner man flertall av 'mann' ved vokalveksling fra a til e for å danne 'menn', og man danner flertall av 'bok' ved vokalveksling fra o til ø pluss en endelse for å danne 'bøker'.
+
+Stadieveksling påvirker _lengden_ til vokalen eller diftongen i vokalsentrumet og _lengden og kvaliteten/typen_ til konsonanten(e) i konsonantsentrumet. Vokalveksling påvirker derimot _kvaliteten_ til vokalen eller diftongen i konsonantsentrumet. Se på de følgende eksemplene på stadieveksling:
+
+- Stadieveksling som påvirker lengden på vokalsentrumet:
+  - Toʹben lij __päll__. 'Der er det en ball.'
+  - Toʹben lie __pääll__. 'Der er det baller.'
+- Stadieveksling som påvirker lengden på konsonantsentrumet:
+  - Tääiʹb lij __mââʹnn__. 'Her er det et egg.'
+  - Tääiʹb lie __mââʹn__. 'Her er det (flere) egg.'
+- Stadieveksling som påvirker lengden på både vokal- og konsonantsentrumet:
+  - Tuõddrest lij __äldd__. 'På vidda er det ei reinsimle.'
+  - Tuõddrest lie __ääld__. 'På vidda er det reinsimler.'
+- Stadieveksling som påvirker kvaliteten/typen til konsonantsentrumet:
+  - Muʹst lij __sieʹss__. 'Jeg har en tante (fars søster).'
+  - Tuʹst lie __sieʹzz__. 'Du har (flere) tanter (fars søstre).'
+
+Vokalveksling påvirker kvaliteten på vokalsentrumet, det vil si hvilken vokal eller diftong det er:
+
+- 
+
+Vokalveksling kan opptre sammen med stadieveksling:
+
+- Tõt lij __kueʹll__. 'Det er en fisk.'
+- Mon vuästam __kuõʹlid__. 'Jeg kjøper fisker.'
+
+Her er vokalvekslinga ueʹ til uõʹ og stadievekslinga ll til l.
+
+> __Pass på:__ I nordsamisk kalles stadievekslinga i blant for konsonantveksling. Dette ordet bør man ikke bruke om skoltesamisk stadieveksling, siden denne påvirker både vokal- og konsonantsentrumet.
 
 ### Stadieveksling
 
@@ -32,9 +66,9 @@ sauʒʒ : saauʒ
 
 Merk at forskjellen på lang og kort diftong ikke markeres i skrift.
 
-Dette er nompl accsg gensg, gi eksempel.
+[Dette er nompl accsg gensg, gi eksempel.]
 
-Oppgaver
+[Oppgaver]
 
 ##### Undergruppa Ygg : Yǥ
 
@@ -42,7 +76,7 @@ I de orda der den andre konsonanten er _gg_, endres denne til _ǥ_ (g med strek)
 
 Dette gjelder ikke om den første konsonanten er _ŋ_, f.eks. siâŋgg 'seng' : siâŋg.
 
-Oppgaver
+[Oppgaver]
 
 ##### Undergruppa Yǧǧ : Yj
 
@@ -50,7 +84,7 @@ I de orda der den andre konsonanten er _ǧǧ_, endres denne til _j_ i svakt stad
 
 Dette gjelder ikke om den første konsonanten er _ŋ_, f.eks. šäʹŋǧǧ 'pirog' : šääʹŋǧ.
 
-Oppgaver
+[Oppgaver]
 
 ##### Undergruppa hXX : uX
 
@@ -60,7 +94,7 @@ Dette gjelder ikke om den andre konsonanten er _k_, f.eks. vihkk 'notisbok' : vi
 
 Merk at det likevel aldri vil bli tre u-er etter hverandre selv om den første vokalen er u. I disse tilfellene blir vokalen forlenga og h faller bort, f.eks. uhss 'dør' : uus.
 
-Oppgaver
+[Oppgaver]
 
 ##### Undergruppa jXX : X og vXX : X
 
@@ -68,7 +102,7 @@ Etter kort _i_ brukes ikke _i_ som en del av konsonantsentrumet, siden dette vil
 
 Etter kort _u_ brukes ikke _u_ som en del av konsonantsentrumet, siden dette vil se ut som en lang _uu_. I steden skrives _v_, f.eks. vuʹvdd 'område'. Når vokalen forlenges i svakt stadium, faller _v_ bort, altså vuʹvdd : vuuʹd.
 
-Oppgaver
+[Oppgaver]
 
 Oppsummerende oppgaver
 
@@ -78,7 +112,7 @@ I denne typen består konsonantsentrumet av to like konsonanter, enten bb, dd, g
 
 Merk at siden diftonglengde ikke merkes i skrift, vil ekstra sterk og sterk grad se like ut selv om de uttales ulikt. Med ordboksortografi ser man forskjellen f.eks. vueʹǯˈǯ 'kjøtt' : vueʹǯǯ.
 
-Oppgaver
+[Oppgaver]
 
 #### Typen XˈX : XX : X
 
@@ -112,7 +146,7 @@ võrr 'blod' : võõr
 
 toll 'bål' : tool
 
-Oppgaver (merk ord som hopper over et stadium)
+[Oppgaver (merk ord som hopper over et stadium)]
 
 #### Typen XˈX : XX : (Z)Z
 
@@ -164,7 +198,7 @@ jokk 'elv' : jooǥǥ
 
 kuss 'ku: kuuzz
 
-Oppgaver
+[Oppgaver]
 
 #### Vokalveksling knytt til stadievekslinga
 

@@ -21,6 +21,7 @@ Denne sida er tenkt som et pedagogisk hjelpemiddel og bygger i stor grad på eks
 
 Viktig kildemateriale er:
 - Feist, Timothy (2015): _A Grammar of Skolt Saami_. Mémoires de la Société Finno-Ougrienne 273. Suomalais-Ugrilainen Seura. <https://doi.org/10.33341/sus.14>
+- Koponen, Eino, Matti Miestamo & Markus Juutinen (2022): Skolt Saami. I: Marianne Bakró-Nagy, Johanna Laakso & Elena Skribnik (red.) _The Oxford Guide to the Uralic Languages_, (pp. 196‒218). Oxford University Press.
 - Moshnikoff, Satu; Jouni Moshnikoff, Eino Koponen og Miika Lehtinen: _Sääʹmǩiõl ǩiõllvueʹppes – Koltansaamen kielioppi_. Sääʹmteʹǧǧ.
 
 Viss man likevel ønsker å sitere denne sida, kan det gjøres slik: 
